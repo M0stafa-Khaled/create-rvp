@@ -23,7 +23,6 @@ The CLI will ask you interactive questions:
 
 - Package manager (pnpm / npm / yarn )
 - TypeScript? 
-- React Compiler (React 19)?
 - Tailwind CSS?
 - React Router?
 - React Query + Axios?
@@ -34,7 +33,7 @@ The CLI will ask you interactive questions:
 
 ## Features
 
-- ⚡️ Vite + React 19 (with optional React Compiler)
+- ⚡️ Vite + React 19 (React Compiler)
 - 🔧 TypeScript (optional)
 - 🎨 Tailwind CSS (optional)
 - 📡 TanStack Query (React Query) + Axios (optional)

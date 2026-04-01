@@ -6,7 +6,6 @@ import { withSpinner } from "./utils/spinner";
 import { CliAnswers } from "./prompts";
 import {
   installESLintPrettier,
-  installReactCompiler,
   installReactHookFormZod,
   installReactQuery,
   installReactRouter,
@@ -41,12 +40,6 @@ export const createProject = async (
 
   if (!tailwindSuccess) {
     clack.log.error("Failed to setup Tailwind. Aborting.");
-    return false;
-  }
-
-  const reactCompilerSuccess = await installReactCompiler(answers, targetDir);
-  if (!reactCompilerSuccess) {
-    clack.log.error("Failed to setup React Compiler. Aborting.");
     return false;
   }
 

@@ -11,7 +11,6 @@ Interactive CLI tool for creating modern **React + Vite** projects with batterie
 - Beautiful interactive prompts (using [inquirer](https://www.npmjs.com/package/inquirer))
 - Vite + React 19 scaffolding
 - Optional **TypeScript**
-- Optional **React Compiler** (new React 19 optimizations)
 - Optional **Tailwind CSS** with PostCSS & autoprefixer
 - Optional **React Router v6**
 - Optional **TanStack Query (React Query) + Axios**

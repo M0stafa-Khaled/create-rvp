@@ -5,7 +5,6 @@ export type CliAnswers = {
   projectName: string;
   packageManager: "pnpm" | "npm" | "yarn";
   useTypescript: boolean;
-  useReactCompiler: boolean;
   useTailwind: boolean;
   useRouter: boolean;
   useReactQueryAxios: boolean;
@@ -105,17 +104,6 @@ export const collectAnswers = async (
     return null;
   }
 
-  // react compiler
-  const useReactCompiler = await clack.confirm({
-    message: "Use React Compiler?",
-    initialValue: false,
-  });
-
-  if (clack.isCancel(useReactCompiler)) {
-    clack.cancel("Operation cancelled.");
-    return null;
-  }
-
   // Tailwind
   const useTailwind = await clack.confirm({
     message: "Use Tailwind CSS?",
@@ -211,7 +199,6 @@ export const collectAnswers = async (
     projectName,
     packageManager: packageManager as CliAnswers["packageManager"],
     useTypescript,
-    useReactCompiler,
     useTailwind,
     useRouter,
     useReactQueryAxios,
