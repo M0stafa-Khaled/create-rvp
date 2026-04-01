@@ -12,7 +12,7 @@ Interactive CLI tool for creating modern **React + Vite** projects with batterie
 - Vite + React 19 scaffolding
 - Optional **TypeScript**
 - Optional **Tailwind CSS** with PostCSS & autoprefixer
-- Optional **React Router v6**
+- Optional **React Router v7**
 - Optional **TanStack Query (React Query) + Axios**
 - Optional **Redux Toolkit** + RTK Query ready
 - Optional **React Hook Form + Zod** for forms & validation
