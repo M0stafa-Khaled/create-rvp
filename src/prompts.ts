@@ -22,7 +22,7 @@ export const collectAnswers = async (
   // Intro note
   clack.note(
     "Interactive scaffolding for modern React + Vite projects\nwith Tailwind, Redux, React Query, etc.",
-    "crvp v1.1.2",
+    "crvp v1.2.0",
   );
   let projectName;
 

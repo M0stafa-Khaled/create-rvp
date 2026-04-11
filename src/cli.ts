@@ -6,12 +6,12 @@ import picocolors from "picocolors";
 import { prepareProjectDirectory } from "./utils/fs";
 import { createProject } from "./creator";
 
-console.log(picocolors.bold("crvp CLI v1.1.2"));
+console.log(picocolors.bold("crvp CLI v1.2.0"));
 
 program
   .name("crvp")
   .description("Interactive CLI to create modern React + Vite projects")
-  .version("1.1.2")
+  .version("1.2.0")
   .argument("[project-name]", "Name of the project (folder)")
   .action(async (projectNameFromArg: string | undefined) => {
     const finalProjectName = projectNameFromArg;

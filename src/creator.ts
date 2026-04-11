@@ -93,7 +93,9 @@ const createViteProject = async (
   answers: CliAnswers,
   targetDir: string,
 ): Promise<boolean> => {
-  const template = answers.useTypescript ? "react-ts" : "react";
+  const template = answers.useTypescript
+    ? "react-compiler-ts"
+    : "react-compiler";
   const pm = answers.packageManager;
 
   let cmd: string;
